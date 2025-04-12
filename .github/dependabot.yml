@@ -1,0 +1,22 @@
+# Configuration file for Dependabot
+# Ensure dependencies are updated to their latest secure versions.
+
+version: 2
+updates:
+  # Handles dependency updates for GitHub Actions workflows
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+
+  # Handles dependency updates for NPM packages
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+
+  # Handles dependency updates for Python packages
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
